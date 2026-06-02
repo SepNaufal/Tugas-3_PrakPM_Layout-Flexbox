@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # pertemuan3_2306078
 
 A new Flutter project.
@@ -15,3 +16,7 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# Tugas-3_PrakPM_Layout-Flexbox
+Tugas 3 dengan materi layout &amp; flexbox
+>>>>>>> 14e5493215c647d507e950674c3380acd563bdbd
